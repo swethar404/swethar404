@@ -92,7 +92,8 @@ Contributed to firmware development, sensor integration, testing, and project pr
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/swetha-rajasekaran-42ba4b2a3
+- 💼 LinkedIn: www.linkedin.com/in/swetharajasekaran
+
 - 📧 Email: swetharajasekaran404@gmail.com
 
 ---
